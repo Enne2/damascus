@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build artifacts
+/src/version.py
+/dist/build/
+
+# Debian packaging
+*.deb
+*.buildinfo
+*.changes
+debian/.debhelper/
+debian/damascus/
+debian/files
+debian/*.log
+debian/*.substvars
+debian/debhelper-build-stamp
+
+# User data
+.damascus/
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
+
+# OS
+.DS_Store
+Thumbs.db

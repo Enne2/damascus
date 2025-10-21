@@ -1,0 +1,2 @@
+#!/bin/bash
+cd /usr/share/damascus && exec python3 damascus.py "$@"

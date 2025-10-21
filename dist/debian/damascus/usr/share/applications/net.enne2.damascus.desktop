@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Damascus
+GenericName=Wallpaper Manager
+Comment=Automatic wallpaper rotation from various sources
+Exec=damascus
+Icon=net.enne2.damascus
+Terminal=false
+Categories=GNOME;GTK;Utility;
+Keywords=wallpaper;background;image;rotation;
+StartupNotify=true
+X-GNOME-UsesNotifications=true

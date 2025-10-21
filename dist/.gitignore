@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+*.spec
+*.pyc
+__pycache__/
+
+# Generated files
+../src/version.py
+../src/__pycache__/
+../src/sources/__pycache__/
+
+# Distribution files
+*.deb
+*.tar.gz
+*.rpm
+
+# PyInstaller
+dist/
+*.egg-info/

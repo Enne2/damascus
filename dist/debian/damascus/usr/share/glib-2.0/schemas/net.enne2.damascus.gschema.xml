@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="net.enne2.damascus" path="/net/enne2/damascus/">
+    <key name="active-source" type="s">
+      <default>"none"</default>
+      <summary>Active wallpaper source</summary>
+      <description>The currently selected wallpaper source</description>
+    </key>
+    
+    <key name="enable-automatic-refresh" type="b">
+      <default>true</default>
+      <summary>Enable automatic refresh</summary>
+      <description>Whether to automatically refresh the wallpaper at intervals</description>
+    </key>
+    
+    <key name="refresh-interval" type="i">
+      <default>900</default>
+      <summary>Refresh interval in seconds</summary>
+      <description>How often to refresh the wallpaper (in seconds)</description>
+    </key>
+    
+    <key name="run-in-background" type="b">
+      <default>false</default>
+      <summary>Run in background</summary>
+      <description>Keep the application running in the background</description>
+    </key>
+    
+    <key name="autostart" type="b">
+      <default>false</default>
+      <summary>Autostart</summary>
+      <description>Start the application automatically on login</description>
+    </key>
+  </schema>
+</schemalist>

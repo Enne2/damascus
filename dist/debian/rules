@@ -1,0 +1,32 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	# Nothing to build
+
+override_dh_auto_test:
+	# Skip tests
+
+override_dh_auto_install:
+	mkdir -p debian/damascus/usr/share/damascus/src
+	mkdir -p debian/damascus/usr/share/damascus/src/sources
+	mkdir -p debian/damascus/usr/share/damascus/data
+	mkdir -p debian/damascus/usr/bin
+	cp damascus.py debian/damascus/usr/share/damascus/
+	cp src/*.py debian/damascus/usr/share/damascus/src/
+	cp src/sources/*.py debian/damascus/usr/share/damascus/src/sources/
+	cp data/net.enne2.damascus.gschema.xml debian/damascus/usr/share/damascus/data/
+	echo '#!/bin/bash' > debian/damascus/usr/bin/damascus
+	echo 'cd /usr/share/damascus && exec python3 damascus.py "$$@"' >> debian/damascus/usr/bin/damascus
+	chmod +x debian/damascus/usr/bin/damascus
+
+override_dh_installgsettings:
+	mkdir -p debian/damascus/usr/share/glib-2.0/schemas
+	cp data/net.enne2.damascus.gschema.xml debian/damascus/usr/share/glib-2.0/schemas/
+
+override_dh_auto_clean:
+	dh_auto_clean
+	rm -rf build *.egg-info
+	find . -type d -name __pycache__ -exec rm -rf {} + 2>/dev/null || true

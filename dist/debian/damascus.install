@@ -1,0 +1,8 @@
+data/net.enne2.damascus.desktop usr/share/applications/
+data/net.enne2.damascus.metainfo.xml usr/share/metainfo/
+icons/hicolor/48x48/apps/net.enne2.damascus.png usr/share/icons/hicolor/48x48/apps/
+icons/hicolor/64x64/apps/net.enne2.damascus.png usr/share/icons/hicolor/64x64/apps/
+icons/hicolor/128x128/apps/net.enne2.damascus.png usr/share/icons/hicolor/128x128/apps/
+icons/hicolor/256x256/apps/net.enne2.damascus.png usr/share/icons/hicolor/256x256/apps/
+icons/hicolor/scalable/apps/net.enne2.damascus.png usr/share/icons/hicolor/scalable/apps/
+screenshots/main_screen.png usr/share/damascus/screenshots/

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>net.enne2.damascus</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  
+  <name>Damascus</name>
+  <summary>Automatic wallpaper rotation from various sources</summary>
+  
+  <description>
+    <p>
+      Damascus is a wallpaper manager for GNOME that automatically rotates
+      your desktop background from various online sources.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Multiple wallpaper sources: Bing Daily, NASA APOD, Google Earth View, Wallhaven, and more</li>
+      <li>Automatic rotation at configurable intervals (from 30 seconds to 24 hours)</li>
+      <li>Wallpaper history with preview thumbnails</li>
+      <li>One-click wallpaper application</li>
+      <li>Background mode with autostart support</li>
+      <li>Beautiful GNOME/Libadwaita interface</li>
+    </ul>
+  </description>
+  
+  <screenshots>
+    <screenshot type="default">
+      <caption>Main window showing wallpaper sources and history</caption>
+    </screenshot>
+  </screenshots>
+  
+  <url type="homepage">https://github.com/Enne2/damascus</url>
+  <url type="bugtracker">https://github.com/Enne2/damascus/issues</url>
+  
+  <developer_name>Matteo Benedetto</developer_name>
+  <update_contact>me@enne2.net</update_contact>
+  
+  <launchable type="desktop-id">net.enne2.damascus.desktop</launchable>
+  
+  <provides>
+    <binary>damascus</binary>
+  </provides>
+  
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">mild</content_attribute>
+  </content_rating>
+  
+  <releases>
+    <release version="1.0.0" date="2025-10-19">
+      <description>
+        <p>Initial release</p>
+        <ul>
+          <li>Multiple wallpaper sources support</li>
+          <li>Automatic rotation with configurable intervals</li>
+          <li>Wallpaper history</li>
+          <li>GNOME integration</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

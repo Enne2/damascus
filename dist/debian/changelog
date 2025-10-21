@@ -1,0 +1,10 @@
+damascus (1.0.0-1) unstable; urgency=medium
+
+  * Initial release
+  * Multiple wallpaper sources support
+  * Automatic rotation with configurable intervals
+  * Wallpaper history with thumbnails
+  * GNOME/Libadwaita integration
+  * Background mode and autostart
+
+ -- Matteo Benedetto <me@enne2.net>  Sat, 19 Oct 2025 01:00:00 +0200

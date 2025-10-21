@@ -1,0 +1,28 @@
+Source: damascus
+Section: gnome
+Priority: optional
+Maintainer: Matteo Benedetto <me@enne2.net>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://github.com/Enne2/damascus
+Vcs-Browser: https://github.com/Enne2/damascus
+Vcs-Git: https://github.com/Enne2/damascus.git
+
+Package: damascus
+Architecture: all
+Depends: python3-gi,
+         gir1.2-gtk-4.0 (>= 4.0.0),
+         gir1.2-adw-1 (>= 1.0.0),
+         gir1.2-gdkpixbuf-2.0,
+         python3-requests
+Recommends: imagemagick
+Description: Wallpaper manager for GNOME
+ Damascus is a wallpaper manager application that allows you to
+ automatically rotate wallpapers from various sources.
+ .
+ Features:
+  - Multiple wallpaper sources (Bing, NASA APOD, Google Earth View, etc.)
+  - Automatic wallpaper rotation at configurable intervals
+  - Wallpaper history and preview
+  - Integration with GNOME desktop
+  - Beautiful Libadwaita interface

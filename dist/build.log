@@ -1,0 +1,12 @@
+[0;34mGenerating version.py...[0m 
+[0;32m✓ Version file generated: 1.0.0[0m 
+[0;34mBuilding binary with PyInstaller...[0m 
+[0;33mCreating PyInstaller spec...[0m 
+[0;33mRunning PyInstaller...[0m 
+cd build/pyinstaller && python3 -m PyInstaller damascus.spec
+126 INFO: PyInstaller: 6.13.0, contrib hooks: unknown
+126 INFO: Python: 3.13.5
+128 INFO: Platform: Linux-6.12.48+deb13-amd64-x86_64-with-glibc2.41
+128 INFO: Python environment: /usr
+ERROR: script '/home/enne2/damascus/dist/build/damascus.py' not found
+make: *** [Makefile:158: pyinstaller] Error 1
